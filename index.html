@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        /* 1. Declara variables con tu nombre, edad y ciudad usando let y const */
+        document.write("<h1 style='color:red'>1. Declara variables con tu nombre, edad y ciudad usando let y const</h1>");
+        let nombre = "Julio";
+        let edad = 36
+        let ciudad = "Cochabamba";
+        document.write("<h2>Nombre: "+nombre+"</h2>" );
+        document.write("<h2>Edad: "+edad+"</h2>" );
+        document.write("<h2>Ciuedad: "+ciudad+"</h2>" );
+        document.write("<h1 style='color:red'>Continuando const</h1>");
+        const nombrec = "Julio-c";
+        const edadc = 38
+        const ciudadc = "Cochabamba-c";
+        document.write("<h2>Nombre: "+nombrec+"</h2>" );
+        document.write("<h2>Edad: "+edadc+"</h2>" );
+        document.write("<h2>Ciuedad: "+ciudadc+"</h2>" );
+        /* 2. Crea variables de diferentes tipos: string, number, boolean, null y undefined */
+        document.write("<h1 style='color:red'>2. Crea variables de diferentes tipos: string, number, boolean, null y undefined </h1>");
+        let tipoString = "Hola";
+        let tipoNumero = 42;
+        let tipoBoolean = true;
+        let tipoNull = null;
+        let tipoUndefined;
+        document.write("<h2>Tipo String: "+tipoString+"</h2>" );
+        document.write("<h2>Tipo Numero: "+tipoNumero+"</h2>" );
+        document.write("<h2>Tipo Boolean: "+tipoBoolean+"</h2>" );
+        document.write("<h2>Tipo Null: "+tipoNull+"</h2>" );
+        document.write("<h2>Tipo Undefined: "+tipoUndefined+"</h2>" );
+        /* 3. Convierte un string numérico a número y viceversa */
+        document.write("<h1 style='color:red'>3. Convierte un string numérico a número y viceversa </h1>");
+        let stringNumerico = "123";
+        let numero = parseInt(stringNumerico); 
+        let numeroAString = numero.toString();
+        document.write("<h2>string 123, a numerico --> parseInt(stringNumero): "+numero+"</h2>" );
+        document.write("<h2>numerio 123 a string --> numero.toString: "+numeroAString+"</h2>" );
+
+
+        document.write("<h1 style='color:red'>4. Crea una calculadora simple que sume, reste, multiplique y divida dos números </h1>");
+        let a = 4;
+        let b = 5;
+        let resultado1 = a + b;
+        let resultado2 = a - b;
+        let resultado3 = a * b;
+        let resultado4 = a / b;
+        document.write("<h2>Dados los numeros: "+a+" y "+b+"</h2>" );
+        document.write("<h2>el resultado suma es: "+resultado1+"</h2>" );
+        document.write("<h2>el resultado de la resta es: "+resultado2+"</h2>" );
+        document.write("<h2>el resultado de la multiplicacion es: "+resultado3+"</h2>" );
+        document.write("<h2>el resultado de la division es: "+resultado4+"</h2>" );
+
+        document.write("<h1 style='color:red'>5. Calcula el área de un círculo dado su radio (usa Math.PI) </h1>");
+        let radio = 4;
+        let area = Math.PI * radio ** 2;
+        document.write("<h2>Dado el Radio: "+radio+" ,calcular el area del circulo</h2>" );
+        document.write("<h2>el area del circulo es: "+area+"</h2>" );
+
+        document.write("<h1 style='color:red'>6. Determina si un número es par o impar usando el operador módulo (%) </h1>");
+        function esPar(numero) {
+        let numeropar = numero % 2 === 0 ? "Par" : "Impar";
+        document.write("<h2>el numero es: "+numeropar+"</h2>" );
+        }
+        esPar(5);
+        
+
+        document.write("<h1 style='color:red'>7. Verifica si un número es positivo, negativo o cero </h1>");
+        function tipoNumeros(numero) {
+        if (numero > 0) document.write("<h2>el numero: "+numero+" es Positivo</h2>" );
+        else if (numero < 0) document.write("<h2>el numero: "+numero+" es Negativo</h2>" );
+        else return "Cero";
+        }
+        tipoNumeros(-3);
+
+        document.write("<h1 style='color:red'>8. Determina si una persona es mayor de edad (18 años o más) </h1>");
+        function esMayorDeEdad(edadm) {
+        let edadMayor= edadm >= 18 ? document.write("<h2>la edad : "+edadm+" es Mayor</h2>" ): document.write("<h2>la edad : "+edadm+" es Menor</h2>" );
+        }
+        esMayorDeEdad(19);
+
+
+        document.write("<h1 style='color:red'>9. Crea un programa que determine el día de la semana según un número del 1 al 7 </h1>");
+        function diaSemana(numeroSemana) {
+        const dias = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"];
+        let resultaSemana = numeroSemana >= 1 && numeroSemana <= 7 ? dias[numeroSemana - 1] : "Número inválido";
+        document.write("<h2>El dia es : "+resultaSemana+" -- </h2>");
+        }
+        diaSemana(1);
+
+        document.write("<h1 style='color:red'>10.Verifica si un año es bisiesto </h1>");
+        function esBisiesto(anio) {
+        let anioDeteminado = (anio % 4 === 0 && anio % 100 !== 0) || (anio % 400 === 0);
+            if (anioDeteminado) {
+                document.write("<h1 style='color:blue'>El año: " + anio +" es Bisiesto</h1>");
+            } else {
+                document.write("<h1 style='color:blue'>El año: " + anio +" no es Bisiesto</h1>");
+            }
+        }
+        esBisiesto(2023);
+
+        document.write("<h1 style='color:red'>11.Imprime los números del 1 al 10 usando un bucle for </h1>");
+        for (let i = 1; i <= 10; i++) {
+        document.write("<h2>el numero es: "+i+"</h2>" );
+        }
+
+        document.write("<h1 style='color:red'>12.Imprime los números pares del 0 al 20 </h1>");
+        for (let i = 0; i <= 20; i += 2) {
+        document.write("<h1 style='color:blue'>Numero par : " + i +" * </h1>");
+        }
+
+        document.write("<h1 style='color:red'>13.Crea una tabla de multiplicar de un número dado </h1>");
+        function tablaMultiplicar(numero) {
+        for (let i = 1; i <= 10; i++) {
+            console.log(`${numero} x ${i} = ${numero * i}`);
+            document.write("<h3>" + numero+ "*"+ i +" = " + numero * i+ "</h3>");
+        }
+        }
+        tablaMultiplicar(5);
+
+        document.write("<h1 style='color:red'>14.Suma todos los números del 1 al 100 </h1>");
+        function sumaHastaCien() {
+        let suma = 0;
+        for (let i = 1; i <= 100; i++) {
+            suma += i;
+        }
+        document.write("<h3> La suma del 1 al cien es: " + suma + "</h3>");
+        return suma;
+        }
+        console.log(sumaHastaCien()); // 5050
+        
+        document.write("<h1 style='color:red'>15.Imprime un patrón de asteriscos en forma de triángulo </h1>");
+        function trianguloAsteriscos(filas) {
+        for (let i = 1; i <= filas; i++) {
+            console.log("*".repeat(i));
+            let asterissco = "*".repeat(i); 
+            document.write("<h3>"+asterissco+"</h3>");
+            }   
+        }
+        trianguloAsteriscos(5);
+
+        document.write("<h1 style='color:red'>16.Cuenta cuántas vocales tiene una palabra </h1>");
+        function contarVocales(palabra) {
+        const vocales = /[aeiou]/gi;
+        let vocalsuma = palabra.match(vocales)?.length || 0;
+        document.write("<h3>Tiene: "+ vocalsuma +" vocales </h3>");
+        return palabra.match(vocales)?.length || 0;
+
+        }
+        contarVocales("hola");
+/*         console.log(contarVocales("hola")); // 2
+        console.log(contarVocales("sol")); // 1 */
+
+
+        document.write("<h1 style='color:red'>17.Invierte una cadena de texto (ejemplo: 'hola' → 'aloh') </h1>");
+        function invertirCadena(cadena) {
+        return cadena.split("").reverse().join("");
+        }
+        console.log(invertirCadena("hola")); // "aloh"
+
+        document.write("<h1 style='color:red'>18.Verifica si una palabra es un palíndromo </h1>");
+        function esPalindromo(palabra) {
+        const invertida = palabra.toLowerCase().split("").reverse().join("");
+        return palabra.toLowerCase() === invertida;
+        }
+        console.log(esPalindromo("radar")); // true
+        console.log(esPalindromo("hola")); // false
+
+        document.write("<h1 style='color:red'>19.Convierte la primera letra de cada palabra a mayúscula </h1>");
+        function capitalizarPalabras(frase) {
+        return frase
+            .split(" ")
+            .map(palabra => palabra.charAt(0).toUpperCase() + palabra.slice(1).toLowerCase())
+            .join(" ");
+        }
+        console.log(capitalizarPalabras("hola mundo")); // "Hola Mundo"
+
+
+        document.write("<h1 style='color:red'>20.Cuenta cuántas palabras tiene una frase </h1>");
+        function contarPalabras(frase) {
+        return frase.trim().split(/\s+/).length;
+        }
+        console.log(contarPalabras("Hola mundo JavaScript")); // 3
+
+        document.write("<h1 style='color:red'>21.Crea un array con 5 números y muestra el mayor y el menor </h1>");
+        function mayorMenor(arr) {
+        return {
+            mayor: Math.max(...arr),
+            menor: Math.min(...arr)
+        };
+        }
+        console.log(mayorMenor([3, 1, 4, 1, 5])); // { mayor: 5, menor: 1 }
+
+        document.write("<h1 style='color:red'>22.Suma todos los elementos de un array </h1>");
+        function sumaArray(arr) {
+        return arr.reduce((suma, num) => suma + num, 0);
+        }
+        console.log(sumaArray([1, 2, 3, 4, 5])); // 15
+
+        document.write("<h1 style='color:red'>23.Crea un nuevo array con el doble de cada número de un array original </h1>");
+        function doblarArray(arr) {
+        return arr.map(num => num * 2);
+        }
+        console.log(doblarArray([1, 2, 3, 4, 5])); // [2, 4, 6, 8, 10]
+
+        document.write("<h1 style='color:red'>24.Elimina los elementos duplicados de un array </h1>");
+        function eliminarDuplicados(arr) {
+        return [...new Set(arr)];
+        }
+        console.log(eliminarDuplicados([1, 2, 2, 3, 3, 4])); // [1, 2, 3, 4]
+
+
+        document.write("<h1 style='color:red'>25.Ordena un array de números de menor a mayor </h1>");
+        function ordenarArray(arr) {
+        return arr.sort((a, b) => a - b);
+        }
+        console.log(ordenarArray([5, 2, 9, 1, 5])); // [1, 2, 5, 5, 9]
+        
+    </script>
+
+</head>
+<body>
+
+</body>
+</html>
